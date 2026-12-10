@@ -1,0 +1,19 @@
+{
+  "name": "repo-exhaust",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Exhaustive whole-repo audit powered by SubQ Savant long context",
+  "bin": {
+    "repo-exhaust": "src/pack.js"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "pack": "node src/pack.js",
+    "audit": "node src/audit.js",
+    "verify": "node src/verify.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -9,6 +9,7 @@ Fill the {{placeholders}} with measured numbers before posting. Never invent num
 
 1/
 I pointed SubQ Savant at an entire repository - 2,719,126 prompt tokens, 2,824 files - in ONE request.
+My largest request so far: 3,668,840 tokens (87.5% of the 4M window), 456 files, one call.
 
 Not a RAG pipeline. Not a summary. The whole tree.
 
@@ -26,6 +27,7 @@ So I built RepoExhaust:
 - packs the whole repo with a per-file sha256 manifest (nothing silently skipped)
 - one audit request -> structured findings with quoted code
 - a second pass where the model attacks its own findings (4/4 confirmed, 1 new)
+- a line resolver: the model quotes code, the tool finds the exact line (12/12 resolved; the model's own line number was right only 6/12)
 - an HTML report
 
 4/
@@ -36,7 +38,7 @@ and had no way to prove coverage of anything.
 That is what long context buys: not more guesses, but a claim you can check.
 
 5/
-Repo: {{repo_url}}
+Repo: https://github.com/Rizkijack/repo-exhaust
 Report screenshots below.
 Built with @subquadratic Savant.
 
@@ -44,13 +46,13 @@ Built with @subquadratic Savant.
 
 ## Variant 2 - short
 
-2.7M tokens. One repo. One request.
+2,719,126 tokens. One repo. One request.
 
 RepoExhaust made @subquadratic Savant read an entire codebase and prove its coverage - then attack its own findings in a second pass.
 
 The chunked baseline produced 31 unverified findings and could not prove coverage. That's the point.
 
-Repo + demo: {{repo_url}}
+Repo + demo: https://github.com/Rizkijack/repo-exhaust
 #BuiltWithSavant #contest
 
 ## Checklist before posting
@@ -59,4 +61,7 @@ Repo + demo: {{repo_url}}
 - [ ] repo public with README explaining Savant usage
 - [ ] screenshots of out/report/index.html
 - [ ] tag @subquadratic, hashtags present
+- [ ] posted inside the contest window (9 Dec 08:00 PT - 15 Dec 23:59 PT)
+- [ ] repo stays public until winners are announced
+- [ ] screenshots of the HTML report attached to the post
 - [ ] form submitted at subq.ai/contextmax (after user review)
